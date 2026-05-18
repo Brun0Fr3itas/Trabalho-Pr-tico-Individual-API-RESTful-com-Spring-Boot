@@ -13,9 +13,9 @@ import java.util.List;
 @Table(name = "usuarios")
 public class Usuario {
 
-    @id
+    @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long id;
+    private Long id;
 
     @NotBlank(message = "O nome é obrigatório")
     private String nome;

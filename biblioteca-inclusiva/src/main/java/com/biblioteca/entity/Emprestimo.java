@@ -9,9 +9,9 @@ import java.time.LocalDate;
 @Table(name = "emprestimos")
 public class Emprestimo {
 
-    @id
+    @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long id;
+    private Long id;
 
     @ManyToOne
     @JoinColumn(name = "usuario_id", nullable = false)
