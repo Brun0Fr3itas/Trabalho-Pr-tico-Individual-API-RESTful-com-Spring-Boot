@@ -6,6 +6,8 @@ import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 
 import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
 
 @Entity
 @Table(name = "usuarios")
@@ -31,4 +33,8 @@ public class Usuario {
     @JoinColumn(name = "perfil_acessibilidade_id", unique = true)
     @JsonManagedReference
     private PerfilAcessibilidade perfilAcessibilidade;
+
+    @OneToMany(mappedBy = "usuario", cascade = CascadeType.ALL, orphanRemoval = true)
+    @JsonManagedReference
+    private List<Emprestimo> emprestimos = new ArrayList<>();
 }

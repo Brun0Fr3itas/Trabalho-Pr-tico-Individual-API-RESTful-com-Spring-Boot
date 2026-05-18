@@ -1,5 +1,6 @@
 package com.biblioteca.entity;
 
+import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Positive;
@@ -38,4 +39,8 @@ public class Livro {
             inverseJoinColumns = @JoinColumn(name = "categoria_id")
     )
     private List<Categoria> categorias = new ArrayList<>();
+
+    @OneToMany(mappedBy = "livro", cascade = CascadeType.ALL)
+    @JsonManagedReference
+    private List<Emprestimo> emprestimos = new ArrayList<>();
 }
