@@ -23,4 +23,52 @@ public class LivroRequestDTO {
     private Integer quantidadeExemplares = 1;
 
     private List<Long> categoriasIds;
+
+    public String getTitulo() {
+        return titulo;
+    }
+
+    public void setTitulo(String titulo) {
+        this.titulo = titulo;
+    }
+
+    public String getAutor() {
+        return autor;
+    }
+
+    public void setAutor(String autor) {
+        this.autor = autor;
+    }
+
+    public String getIsbn() {
+        return isbn;
+    }
+
+    public void setIsbn(String isbn) {
+        this.isbn = isbn;
+    }
+
+    public Integer getAnoPublicacao() {
+        return anoPublicacao;
+    }
+
+    public void setAnoPublicacao(Integer anoPublicacao) {
+        this.anoPublicacao = anoPublicacao;
+    }
+
+    public Integer getQuantidadeExemplares() {
+        return quantidadeExemplares;
+    }
+
+    public void setQuantidadeExemplares(Integer quantidadeExemplares) {
+        this.quantidadeExemplares = quantidadeExemplares;
+    }
+
+    public List<Long> getCategoriasIds() {
+        return categoriasIds;
+    }
+
+    public void setCategoriasIds(List<Long> categoriasIds) {
+        this.categoriasIds = categoriasIds;
+    }
 }

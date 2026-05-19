@@ -26,4 +26,60 @@ public class PerfilAcessibilidade {
     @OneToOne(mappedBy = "perfilAcessibilidade")
     @JsonBackReference
     private Usuario usuario;
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public boolean isBraille() {
+        return braille;
+    }
+
+    public void setBraille(boolean braille) {
+        this.braille = braille;
+    }
+
+    public boolean isAudioLivro() {
+        return audioLivro;
+    }
+
+    public void setAudioLivro(boolean audioLivro) {
+        this.audioLivro = audioLivro;
+    }
+
+    public boolean isFonteGrande() {
+        return fonteGrande;
+    }
+
+    public void setFonteGrande(boolean fonteGrande) {
+        this.fonteGrande = fonteGrande;
+    }
+
+    public boolean isLibras() {
+        return libras;
+    }
+
+    public void setLibras(boolean libras) {
+        this.libras = libras;
+    }
+
+    public String getOutrasNecessidades() {
+        return outrasNecessidades;
+    }
+
+    public void setOutrasNecessidades(String outrasNecessidades) {
+        this.outrasNecessidades = outrasNecessidades;
+    }
+
+    public Usuario getUsuario() {
+        return usuario;
+    }
+
+    public void setUsuario(Usuario usuario) {
+        this.usuario = usuario;
+    }
 }
