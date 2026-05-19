@@ -2,6 +2,7 @@ package com.biblioteca.entity;
 
 import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.*;
+import jakarta.validation.constraints.Size;
 
 @Entity
 @Table(name = "perfis_acessibilidade")
@@ -19,6 +20,7 @@ public class PerfilAcessibilidade {
 
     private boolean libras;
 
+    @Size(max = 200, message = "Outras necessidades deve ter no máximo 200 caracteres")
     private String outrasNecessidades;
 
     @OneToOne(mappedBy = "perfilAcessibilidade")
