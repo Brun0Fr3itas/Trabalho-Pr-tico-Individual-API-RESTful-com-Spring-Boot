@@ -29,6 +29,6 @@ public class UsuarioRequestDTO {
 
     private boolean libras;
 
-    @Size(max = 200, message = "Outras necessidades deve ter no máximo 200 caracteres")
+    @Size(max = 200, message = "As outras necessidades deve ter no máximo 200 caracteres")
     private String outrasNecessidades;
 }
