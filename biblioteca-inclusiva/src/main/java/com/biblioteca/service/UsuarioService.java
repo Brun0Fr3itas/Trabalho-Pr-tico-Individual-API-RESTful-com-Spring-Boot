@@ -6,7 +6,6 @@ import com.biblioteca.entity.PerfilAcessibilidade;
 import com.biblioteca.entity.Usuario;
 import com.biblioteca.repository.UsuarioRepository;
 import jakarta.persistence.EntityNotFoundException;
-import org.springframework.stereotype.Repository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
