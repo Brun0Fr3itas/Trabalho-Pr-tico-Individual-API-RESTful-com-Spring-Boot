@@ -48,6 +48,7 @@ public class EmprestimoService {
         emprestimo.setDataEmprestimo(LocalDate.now());
 
         LocalDate dataPrevista = dto.getDataDevolucaoPrevista() != null ?
+                // Devolução prevista em 2 semanas foi baseado em uma pesquisa de google, conforme encontrará nos prints
                 dto.getDataDevolucaoPrevista() : LocalDate.now().plusDays(14);
         emprestimo.setDataDevolucaoPrevista(dataPrevista);
 

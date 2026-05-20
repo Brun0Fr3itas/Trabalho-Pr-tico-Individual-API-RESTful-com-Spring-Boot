@@ -37,9 +37,9 @@ public class LivroService {
         livro.setDisponivel(true);
         livro.setQuantidadeExemplares(dto.getQuantidadeExemplares());
 
-        if (dto.getCategoriasIds() != null && !dto.getCategoriasIds().isEmpty()) {
+        if(dto.getCategoriasIds() != null && !dto.getCategoriasIds().isEmpty()){
             List<Categoria> categorias = new ArrayList<>();
-            for (Long catId : dto.getCategoriasIds()) {
+            for (Long catId : dto.getCategoriasIds()){
                 Categoria categoria = categoriaRepository.findById(catId)
                         .orElseThrow(() -> new EntityNotFoundException("Categoria não encontrada com ID: " + catId));
                 categorias.add(categoria);

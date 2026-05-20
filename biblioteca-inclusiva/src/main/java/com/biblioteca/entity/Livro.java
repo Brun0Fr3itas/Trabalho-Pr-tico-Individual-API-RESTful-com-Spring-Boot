@@ -28,6 +28,7 @@ public class Livro {
             regexp = "^(?:97[89])?\\d{9}[\\dX]$",
             message = "ISBN inválido. Use formato ISBN-10 ou ISBN-13"
     )
+    //Esse exemplo de ISBN não foi usado por acaso, ele mostra o meu livro favorito... Recomendo demais
     @Schema(description = "ISBN do livro", example = "9788551003657")
     @Column(unique = true)
     private String isbn;
