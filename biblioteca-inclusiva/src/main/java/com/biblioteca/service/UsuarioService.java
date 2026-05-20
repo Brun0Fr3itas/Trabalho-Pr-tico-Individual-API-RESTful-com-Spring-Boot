@@ -4,6 +4,7 @@ import com.biblioteca.dto.request.UsuarioRequestDTO;
 import com.biblioteca.dto.response.UsuarioResponseDTO;
 import com.biblioteca.entity.PerfilAcessibilidade;
 import com.biblioteca.entity.Usuario;
+import com.biblioteca.exception.ResourceNotFoundException;
 import com.biblioteca.repository.UsuarioRepository;
 import jakarta.persistence.EntityNotFoundException;
 import org.springframework.stereotype.Service;
@@ -80,11 +81,10 @@ public class UsuarioService {
     }
 
     @Transactional
-    public void deletar(Long id){
-        if(repository.existsById(id)){
-            throw new EntityNotFoundException("Usuário não encontrado com ID: " + id);
-        }
-        repository.deleteById(id);
+    public void deletar(Long id) {
+        Usuario usuario = repository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException("Usuário não encontrado com ID: " + id));
+        repository.delete(usuario);
     }
 
     private UsuarioResponseDTO toResponseDTO(Usuario usuario){

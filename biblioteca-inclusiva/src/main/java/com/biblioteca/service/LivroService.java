@@ -8,6 +8,7 @@ import com.biblioteca.entity.Livro;
 import com.biblioteca.repository.CategoriaRepository;
 import com.biblioteca.repository.LivroRepository;
 import jakarta.persistence.EntityNotFoundException;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -17,11 +18,14 @@ import java.util.List;
 @Service
 public class LivroService {
 
-    private final LivroRepository repository;
+    private final LivroRepository livroRepository;
+    private final CategoriaRepository categoriaRepository;
 
-    public LivroService(LivroRepository repository) { this.repository = repository; }
-
-    private CategoriaRepository categoriaRepository;
+    @Autowired
+    public LivroService(LivroRepository livroRepository, CategoriaRepository categoriaRepository) {
+        this.livroRepository = livroRepository;
+        this.categoriaRepository = categoriaRepository;
+    }
 
     @Transactional
     public LivroResponseDTO criar(LivroRequestDTO dto){
@@ -43,25 +47,25 @@ public class LivroService {
             livro.setCategorias(categorias);
         }
 
-        Livro livroSalvo = repository.save(livro);
+        Livro livroSalvo = livroRepository.save(livro);
         return toResponseDTO(livroSalvo);
     }
 
     public List<LivroResponseDTO> listarTodos(){
-        return repository.findAll().stream()
+        return livroRepository.findAll().stream()
                 .map(this::toResponseDTO)
                 .toList();
     }
 
     public LivroResponseDTO buscarPorId(Long id){
-        Livro livro = repository.findById(id)
+        Livro livro = livroRepository.findById(id)
                 .orElseThrow(() -> new EntityNotFoundException("Livro não encontrado com ID: " + id));
         return toResponseDTO(livro);
     }
 
     @Transactional
     public LivroResponseDTO atualizar(Long id, LivroRequestDTO dto){
-        Livro livro = repository.findById(id)
+        Livro livro = livroRepository.findById(id)
                 .orElseThrow(() -> new EntityNotFoundException("Livro não encontrado com ID: " + id));
 
         livro.setTitulo(dto.getTitulo());
@@ -79,16 +83,16 @@ public class LivroService {
             }
             livro.setCategorias(categorias);
         }
-        Livro livroAtualizado = repository.save(livro);
+        Livro livroAtualizado = livroRepository.save(livro);
         return toResponseDTO(livroAtualizado);
     }
 
     @Transactional
     public void deletar(Long id){
-        if(repository.existsById(id)){
+        if(livroRepository.existsById(id)){
             throw new EntityNotFoundException("Livro não encontrado com ID: " + id);
         }
-        repository.deleteById(id);
+        livroRepository.deleteById(id);
     }
 
     private LivroResponseDTO toResponseDTO(Livro livro){

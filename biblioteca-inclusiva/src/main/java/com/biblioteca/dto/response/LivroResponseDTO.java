@@ -34,7 +34,7 @@ public class LivroResponseDTO {
     }
 
     public void setAutor(String autor) {
-        this.autor = this.autor;
+        this.autor = autor;
     }
 
     public String getIsbn() {

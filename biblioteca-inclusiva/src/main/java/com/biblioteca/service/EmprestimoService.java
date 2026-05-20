@@ -110,7 +110,7 @@ public class EmprestimoService {
         dto.setTituloLivro(emprestimo.getLivro().getTitulo());
         dto.setDataEmprestimo(emprestimo.getDataEmprestimo());
         dto.setDataDevolucaoPrevista(emprestimo.getDataDevolucaoPrevista());
-        dto.setDataDevolucaoReal(emprestimo.getDataDevolucaoRealizado());
+        dto.setDataDevolucaoRealizado(emprestimo.getDataDevolucaoRealizado());
         dto.setStatus(emprestimo.getStatus());
         return dto;
     }

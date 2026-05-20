@@ -11,7 +11,7 @@ public class EmprestimoResponseDTO {
     private String tituloLivro;
     private LocalDate dataEmprestimo;
     private LocalDate dataDevolucaoPrevista;
-    private LocalDate dataDevolucaoReal;
+    private LocalDate dataDevolucaoRealizado;
     private String status;
 
     public Long getId() {
@@ -70,12 +70,12 @@ public class EmprestimoResponseDTO {
         this.dataDevolucaoPrevista = dataDevolucaoPrevista;
     }
 
-    public LocalDate getDataDevolucaoReal() {
-        return dataDevolucaoReal;
+    public LocalDate getDataDevolucaoRealizado() {
+        return dataDevolucaoRealizado;
     }
 
-    public void setDataDevolucaoReal(LocalDate dataDevolucaoReal) {
-        this.dataDevolucaoReal = dataDevolucaoReal;
+    public void setDataDevolucaoRealizado(LocalDate dataDevolucaoRealizado) {
+        this.dataDevolucaoRealizado = dataDevolucaoRealizado;
     }
 
     public String getStatus() {
