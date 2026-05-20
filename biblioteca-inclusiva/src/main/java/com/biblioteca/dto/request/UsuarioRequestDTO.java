@@ -1,8 +1,10 @@
 package com.biblioteca.dto.request;
 
+import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.persistence.Column;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
 
 import java.time.LocalDate;
@@ -19,6 +21,11 @@ public class UsuarioRequestDTO {
 
     private LocalDate dataNascimento;
 
+    @Pattern(
+            regexp = "\\(\\d{2}\\)\\s\\d{4,5}-\\d{4}",
+            message = "Telefone deve seguir o formato (XX) XXXXX-XXXX ou (XX) XXXX-XXXX"
+    )
+    @Schema(description = "Telefone com DDD", example = "(24) 98765-4321")
     private String telefone;
 
     private boolean braille;

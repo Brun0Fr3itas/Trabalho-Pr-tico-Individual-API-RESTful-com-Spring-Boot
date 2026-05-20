@@ -1,7 +1,9 @@
 package com.biblioteca.dto.request;
 
+import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.persistence.Column;
 import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Positive;
 
 import java.util.List;
@@ -14,6 +16,11 @@ public class LivroRequestDTO {
     @NotBlank(message = "O autor é obrigatório")
     private String autor;
 
+    @Pattern(
+            regexp = "^(?:97[89])?\\d{9}[\\dX]$",
+            message = "ISBN inválido. Use formato ISBN-10 ou ISBN-13"
+    )
+    @Schema(description = "ISBN do livro", example = "9788551003657")
     @Column(unique = true)
     private String isbn;
 
