@@ -24,11 +24,11 @@ API RESTful desenvolvida com **Spring Boot** e **PostgreSQL** para gerenciamento
   
   controller/
   
-  dto/
+  dto
   
-    request/
+    /request/
   
-    response/
+    /response/
   
   entity/
   
