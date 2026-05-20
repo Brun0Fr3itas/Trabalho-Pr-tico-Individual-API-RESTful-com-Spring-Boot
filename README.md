@@ -19,12 +19,15 @@ API RESTful desenvolvida com **Spring Boot** e **PostgreSQL** para gerenciamento
 - ## 📁 Estrutura do Projeto
 
   src/main/java/com/biblioteca/
+  
   config/
   
   controller/
   
   dto/
+  
     request/
+  
     response/
   
   entity/
