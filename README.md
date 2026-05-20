@@ -64,31 +64,51 @@ Execute a classe BibliotecaInclusivaApplication diretamente pela IDE.
 📌Endpoints Principais
 
 Usuários
+
 POST /usuarios - Criar
+
 GET /usuarios - Listar todos
+
 GET /usuarios/{id} - Buscar por ID
+
 PUT /usuarios/{id} - Atualizar
+
 DELETE /usuarios/{id} - Deletar
 
 Livros
+
 POST /livros - Criar
+
 GET /livros - Listar todos
+
 GET /livros/{id} - Buscar por ID
+
 PUT /livros/{id} - Atualizar
+
 DELETE /livros/{id} - Deletar
 
 Categorias
+
 POST /categorias - Criar
+
 GET /categorias - Listar todos
+
 GET /categorias/{id} - Buscar por ID
+
 PUT /categorias/{id} - Atualizar
+
 DELETE /categorias/{id} - Deletar
 
 Empréstimos
+
 POST /emprestimos - Criar
+
 GET /emprestimos - Listar todos
+
 GET /emprestimos/{id} - Buscar por ID
+
 PATCH /emprestimos/{id}/devolucao - Atualizar devolução
+
 DELETE /emprestimos/{id} - Deletar
 
 📖Documentação
@@ -102,12 +122,19 @@ http://localhost:8080/v3/api-docs
 ⭐Funcionalidades Implementadas
 
 ✅CRUD completo para todas as entidades
+
 ✅Relacionamentos JPA (OneToOne, OneToMany, ManyToMany)
+
 ✅DTOs Request e Response
+
 ✅Bean Validation completa
+
 ✅Tratamento global de exceções (@ControllerAdvice)
+
 ✅Documentação com Swagger/OpenAPI
+
 ✅Uso correto de @JsonManagedReference e @JsonBackReference
+
 ✅Injeção de dependências via construtor
 
 🗄️Banco de DadosPostgreSQL
