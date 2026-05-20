@@ -6,6 +6,7 @@ public class LivroResponseDTO {
 
     private Long id;
     private String titulo;
+    private String autor;
     private String isbn;
     private Integer anoPublicacao;
     private boolean disponivel;
@@ -26,6 +27,14 @@ public class LivroResponseDTO {
 
     public void setTitulo(String titulo) {
         this.titulo = titulo;
+    }
+
+    public String getAutor() {
+        return autor;
+    }
+
+    public void setAutor(String autor) {
+        this.autor = this.autor;
     }
 
     public String getIsbn() {

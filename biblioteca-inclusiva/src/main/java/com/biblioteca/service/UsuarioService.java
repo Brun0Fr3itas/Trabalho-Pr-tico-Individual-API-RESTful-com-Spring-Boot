@@ -16,7 +16,6 @@ import java.util.List;
 public class UsuarioService {
 
     private final UsuarioRepository repository;
-    private UsuarioRepository usuarioRepository;
 
     public UsuarioService(UsuarioRepository repository){
         this.repository = repository;
@@ -27,6 +26,7 @@ public class UsuarioService {
         if(repository.existsByEmail(dto.getEmail())){
             throw new RuntimeException("Já existe um usuário cadastrado com esse email");
         }
+
         Usuario usuario = new Usuario();
         usuario.setNome(dto.getNome());
         usuario.setEmail(dto.getEmail());
@@ -52,7 +52,7 @@ public class UsuarioService {
                 .toList();
     }
 
-    public UsuarioResponseDTO buscarPorId(Long id) {
+    public UsuarioResponseDTO buscarPorId(Long id){
         Usuario usuario = repository.findById(id)
                 .orElseThrow(() -> new EntityNotFoundException("Usuário não encontrado com ID: " + id));
         return toResponseDTO(usuario);
@@ -76,8 +76,8 @@ public class UsuarioService {
             perfil.setLibras(dto.isLibras());
             perfil.setOutrasNecessidades(dto.getOutrasNecessidades());
         }
-        Usuario atualizado = repository.save(usuario);
-        return toResponseDTO(atualizado);
+        Usuario usuarioAtualizado = repository.save(usuario);
+        return toResponseDTO(usuarioAtualizado);
     }
 
     @Transactional
