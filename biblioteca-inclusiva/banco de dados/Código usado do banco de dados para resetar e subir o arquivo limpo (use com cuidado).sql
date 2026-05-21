@@ -1,0 +1,1 @@
+TRUNCATE TABLE livro_categoria, emprestimos, livros, categorias, usuarios RESTART IDENTITY CASCADE;
