@@ -37,6 +37,7 @@ public class LivroService {
         livro.setDisponivel(true);
         livro.setQuantidadeExemplares(dto.getQuantidadeExemplares());
 
+        // Associar categorias ao livro
         if(dto.getCategoriasIds() != null && !dto.getCategoriasIds().isEmpty()){
             List<Categoria> categorias = new ArrayList<>();
             for (Long catId : dto.getCategoriasIds()){

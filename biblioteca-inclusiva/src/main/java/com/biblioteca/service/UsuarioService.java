@@ -33,6 +33,7 @@ public class UsuarioService {
         usuario.setDataNascimento(dto.getDataNascimento());
         usuario.setTelefone(dto.getTelefone());
 
+        // Associar o perfil de acessibilidade
         PerfilAcessibilidade perfil = new PerfilAcessibilidade();
         perfil.setBraille(dto.isBraille());
         perfil.setAudioLivro(dto.isAudioLivro());
