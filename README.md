@@ -2,7 +2,7 @@
 
 ## 📋 Descrição do Projeto
 
-API RESTful desenvolvida com **Spring Boot** e **PostgreSQL** para gerenciamento de uma biblioteca inclusiva, com foco em acessibilidade. O projeto foi desenvolvido como trabalho individual do Curso RESIDÊNCIA EM TIC/ SOFTWARE(Serratec), disciplina de Desenvolvimento de API Restful, para o docente Romulo de Oliveira Lima.
+API RESTful desenvolvida com Spring Boot e PostgreSQL para o gerenciamento de uma biblioteca inclusiva, com foco em acessibilidade. O projeto foi desenvolvido como trabalho individual do Curso de Residência em TIC/Software (Serratec), na disciplina de Desenvolvimento de API RESTful. Todo o desenvolvimento foi registrado no repositório desde a criação do projeto pelo Spring Initializr (confira os primeiros commits) até o estado final completo. Para o docente Rômulo de Oliveira Lima.
 
 **Aluno:** Bruno da Silva de Sousa Freitas
 
