@@ -138,10 +138,13 @@ http://localhost:8080/v3/api-docs
 ✅Injeção de dependências via construtor
 
 🗄️Banco de DadosPostgreSQL
+
 Tabelas criadas automaticamente via spring.jpa.hibernate.ddl-auto=update
 
 Contato
+
 Aluno: Bruno da Silva de Sousa Freitas
+
 GitHub: https://github.com/Brun0Fr3itas
 
 <img width="750" height="600" alt="500" src="https://github.com/user-attachments/assets/663aa8a7-70f6-4439-8c3a-e5a637c0f257" />
